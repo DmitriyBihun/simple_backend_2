@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "name": "Ноутбук Acer Nitro Lite NL16-71G-58HN",
+    "price": 36999,
+    "category": "laptops",
+    "imageUrl": "https://content2.rozetka.com.ua/goods/images/big/597709595.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Ноутбук Acer Aspire Lite AL15-33P-36Y4",
+    "price": 16999,
+    "category": "laptops",
+    "imageUrl": "https://content.rozetka.com.ua/goods/images/big/630769496.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Ноутбук Apple MacBook Air 13.6",
+    "price": 43500,
+    "category": "laptops",
+    "imageUrl": "https://content.rozetka.com.ua/goods/images/big/486195992.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Apple iPhone 16e 128GB White",
+    "price": 27999,
+    "category": "phones",
+    "imageUrl": "https://img1.kakaku.k-img.com/images/maga/icv/sp828/22124/00.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Apple iPhone 17 Pro Max 256GB Cosmic Orange",
+    "price": 69999,
+    "category": "phones",
+    "imageUrl": "https://frankfurt.apollo.olxcdn.com/v1/files/ze090emhl4081-UZ/image"
+  },
+  {
+    "id": 6,
+    "name": "Samsung Galaxy S25 Ultra 12/256GB Titanium Black",
+    "price": 54000,
+    "category": "phones",
+    "imageUrl": "https://webmasto.com/wp-content/uploads/2025/01/Samsung-Galaxy-S25-Ultra-3.webp"
+  },
+  {
+    "id": 7,
+    "name": "Монітор 24.5 Acer EK251QGbi (UM.KE1EE.G01)",
+    "price": 3599,
+    "category": "monitors",
+    "imageUrl": "https://content1.rozetka.com.ua/goods/images/big/565659453.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Монітор 24.5 Asus TUF Gaming VG259QMR5A",
+    "price": 7124,
+    "category": "monitors",
+    "imageUrl": "https://content.rozetka.com.ua/goods/images/big/585181687.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Монітор 32 Samsung Odyssey DG50 S32DG500EI",
+    "price": 12824,
+    "category": "monitors",
+    "imageUrl": "https://content.rozetka.com.ua/goods/images/big/575059899.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Телевізор Samsung QLED 55 QE55Q7FAAUXUA",
+    "price": 23749,
+    "category": "tv",
+    "imageUrl": "https://content.rozetka.com.ua/goods/images/big/629018299.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Телевізор Ergo QLED 43 43JUQ7500",
+    "price": 10119,
+    "category": "tv",
+    "imageUrl": "https://content.rozetka.com.ua/goods/images/big/598908825.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Телевізор LG OLED 55 OLED55C54LA",
+    "price": 69999,
+    "category": "tv",
+    "imageUrl": "https://content2.rozetka.com.ua/goods/images/big/632446348.jpg"
+  }
+]
